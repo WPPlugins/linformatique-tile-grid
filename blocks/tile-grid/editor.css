@@ -1,0 +1,110 @@
+/* Tile Grid block: editor interface only.
+ * Large text and buttons, for comfortable reading and clicking.
+ */
+
+.litg-editor .litg-editor-toggle {
+	margin: 0 0 12px;
+}
+
+.litg-editor .litg-editor-panel {
+	font-size: 16px;
+	line-height: 1.5;
+	padding: 4px 0;
+}
+
+.litg-editor h3 {
+	font-size: 1.25rem;
+	margin: 24px 0 10px;
+}
+
+.litg-editor .components-base-control__label,
+.litg-editor label {
+	font-size: 16px;
+}
+
+.litg-editor input[type="text"],
+.litg-editor input[type="url"],
+.litg-editor input[type="search"] {
+	font-size: 16px;
+	min-height: 40px;
+}
+
+.litg-editor .components-button {
+	min-height: 40px;
+	font-size: 15px;
+	margin: 0 6px 6px 0;
+}
+
+.litg-editor .litg-result {
+	display: block;
+	width: 100%;
+	min-height: 48px;
+	margin: 0 0 6px;
+	text-align: left;
+	white-space: normal;
+	height: auto;
+	padding: 8px 12px;
+}
+
+.litg-editor .litg-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: flex-start;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	padding: 12px;
+	margin-bottom: 12px;
+}
+
+.litg-editor .litg-thumb-wrap {
+	flex: 0 0 96px;
+}
+
+.litg-editor .litg-thumb {
+	display: block;
+	width: 96px;
+	height: 72px;
+	object-fit: cover;
+	border-radius: 8px;
+	margin-bottom: 6px;
+}
+
+.litg-editor .litg-thumb-empty {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: #e6e6e6;
+	color: #555;
+	font-size: 13px;
+	text-align: center;
+}
+
+.litg-editor .litg-fields {
+	flex: 1 1 220px;
+	min-width: 0;
+}
+
+.litg-editor .litg-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	flex: 0 0 auto;
+}
+
+.litg-editor .litg-actions .components-button {
+	margin: 0;
+}
+
+.litg-editor .litg-add-button {
+	margin: 12px 0 0;
+}
+
+.litg-editor .litg-preview {
+	margin-top: 8px;
+	padding: 16px;
+	border: 2px dashed #c3c4c7;
+	border-radius: 12px;
+	background: #fff;
+}

@@ -1,0 +1,123 @@
+/* Tile Grid block: front end AND editor preview. */
+
+.litg-tile-grid {
+	--litg-primary: #ff6f61;
+	--litg-secondary: #fbaf12;
+	--litg-background: #ffffff;
+	--litg-text: #2b2b2b;
+	--litg-border: #eee0d8;
+
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	color: var(--litg-text);
+	box-sizing: border-box;
+}
+
+.litg-tile-grid *,
+.litg-tile-grid *::before,
+.litg-tile-grid *::after {
+	box-sizing: border-box;
+}
+
+.litg-tile-grid [hidden] {
+	display: none !important;
+}
+
+.litg-tile-grid .litg-grid {
+	display: grid;
+	grid-template-columns: repeat(var(--litg-columns-desktop, 4), minmax(0, 1fr));
+	gap: 20px;
+}
+
+.litg-tile-grid .litg-card {
+	display: block;
+	text-decoration: none;
+	color: inherit;
+	background: var(--litg-background);
+	border: 2px solid var(--litg-border);
+	border-radius: 14px;
+	overflow: hidden;
+	transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.litg-tile-grid .litg-card:hover,
+.litg-tile-grid .litg-card:focus-visible {
+	transform: translateY(-4px);
+	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+	border-color: var(--litg-primary);
+	outline: none;
+}
+
+.litg-tile-grid .litg-card-image {
+	display: block;
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	background: var(--litg-secondary);
+	overflow: hidden;
+}
+
+.litg-tile-grid .litg-card-image img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.litg-tile-grid .litg-card-title {
+	display: block;
+	padding: 12px 14px;
+	font-weight: 600;
+	text-align: center;
+}
+
+.litg-tile-grid .litg-empty {
+	text-align: center;
+	color: #666;
+	padding: 40px 0;
+}
+
+/* Visitor search bar */
+.litg-tile-grid .litg-search {
+	margin: 0 0 20px;
+}
+
+.litg-tile-grid .litg-search-label {
+	display: block;
+	font-size: 1.15rem;
+	font-weight: 600;
+	margin-bottom: 8px;
+}
+
+.litg-tile-grid .litg-search-input {
+	display: block;
+	width: 100%;
+	font-size: 1.15rem;
+	padding: 12px 14px;
+	border: 2px solid var(--litg-border);
+	border-radius: 10px;
+	background: var(--litg-background);
+	color: var(--litg-text);
+}
+
+.litg-tile-grid .litg-search-input:focus {
+	outline: 3px solid var(--litg-primary);
+	outline-offset: 2px;
+}
+
+.litg-tile-grid .litg-no-results {
+	text-align: center;
+	font-size: 1.15rem;
+	color: #555;
+	padding: 30px 0;
+}
+
+@media (max-width: 480px) {
+	.litg-tile-grid .litg-grid {
+		grid-template-columns: repeat(var(--litg-columns-mobile, 2), minmax(0, 1fr));
+		gap: 14px;
+	}
+
+	.litg-tile-grid .litg-card-title {
+		font-size: 0.9rem;
+		padding: 10px;
+	}
+}
